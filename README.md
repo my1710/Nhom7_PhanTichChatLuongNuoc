@@ -156,14 +156,27 @@ Dự án phục vụ mục đích học tập và nghiên cứu.
 ---
 ## Demo thành quả
 
-![img1](ImgRealsuit/Screenshot 2026-03-18 at 22.22.52.png)
-![img2](ImgRealsuit/Screenshot 2026-03-18 at 22.23.02.png)
-![img3](ImgRealsuit/Screenshot 2026-03-18 at 22.23.14.png)
-![img4](ImgRealsuit/Screenshot 2026-03-18 at 22.23.27.png)
-![img5](ImgRealsuit/Screenshot 2026-03-18 at 22.23.41.png)
-![img6](ImgRealsuit/Screenshot 2026-03-18 at 22.23.59.png)
-![img7](ImgRealsuit/Screenshot 2026-03-18 at 22.24.15.png)
-![img8](ImgRealsuit/Screenshot 2026-03-18 at 22.24.31.png)
-![img9](ImgRealsuit/Screenshot 2026-03-18 at 22.24.44.png)
+<p align="center">
+  <img src="github/ImgRealsuit/Screenshot 2026-03-18 at 22.22.52.png" width="300"/>
+  <img src="github/ImgRealsuit/Screenshot 2026-03-18 at 22.23.02.png" width="300"/>
+</p>
 
+<p align="center">
+  <img src="github/ImgRealsuit/Screenshot 2026-03-18 at 22.23.14.png" width="300"/>
+  <img src="github/ImgRealsuit/Screenshot 2026-03-18 at 22.23.27.png" width="300"/>
+</p>
+
+<p align="center">
+  <img src="github/ImgRealsuit/Screenshot 2026-03-18 at 22.23.41.png" width="300"/>
+  <img src="github/ImgRealsuit/Screenshot 2026-03-18 at 22.23.59.png" width="300"/>
+</p>
+
+<p align="center">
+  <img src="github/ImgRealsuit/Screenshot 2026-03-18 at 22.24.15.png" width="300"/>
+  <img src="github/ImgRealsuit/Screenshot 2026-03-18 at 22.24.31.png" width="300"/>
+</p>
+
+<p align="center">
+  <img src="github/ImgRealsuit/Screenshot 2026-03-18 at 22.24.44.png" width="300"/>
+</p>
 
