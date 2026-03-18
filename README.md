@@ -120,10 +120,10 @@ Dự án này tập trung vào việc phân tích và đánh giá chất lượn
 ---
 
 ## 📂 Cấu trúc thư mục
-├── WaterQuality.ipynb # Notebook chính
-├── water_potability.csv # Dữ liệu
-├── BTL_Data.pdf # Báo cáo chi tiết
-└── README.md # File mô tả dự án
+- ├── WaterQuality.ipynb # Notebook chính
+- ├── water_potability.csv # Dữ liệu
+- ├── BTL_Data.pdf # Báo cáo chi tiết
+- └── README.md # File mô tả dự án
 
 --
 ## 🚀 Hướng dẫn chạy
